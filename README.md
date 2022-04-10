@@ -1,6 +1,6 @@
-#Neovim setup and configuration with plug.vim and git plugins.
+# Neovim setup and configuration with plug.vim and git plugins.
 
-##General Description
+## General Description
 
     Dear reader,
     Here are the  detailed steps Iused to install Newovim on Ubuntu.
@@ -20,18 +20,18 @@
     $ sudo add-apt-repository ppa:neovim-ppa/unstable
     ''''
     
-    *Update and Install
+    * Update and Install
     ''''
     $ sudo apt-get update
     $ sudo apt-get install neovim
     ''''
     
-    *Install Prereqs (just incase they are not automagically installed).
+    * Install Prereqs (just incase they are not automagically installed).
     ''''
     sudo apt-get install python-dev python-pip python3-dev python3-pip
     ''''
     
-    *Run the following;
+    * Run the following;
     ''''
     Sudo apt inbstall neovim
     ''''
