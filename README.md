@@ -11,9 +11,9 @@
     Little or none of what I do here is original, but rather a composite of multiple expert sources I have learned from.
     I consider these folks to be my teachers/mentors on Neovim setup and configuration.
 
-##Sections
+## Sections
 
-###Neovim Install for Ubuntu 20.04
+### Neovim Install for Ubuntu 20.04
     *Open Terminal
     *Add The Repository
     ''''
