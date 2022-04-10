@@ -1,1 +1,1 @@
-Welcome to the nvim wiki!
+# Welcome to the nvim wiki!
