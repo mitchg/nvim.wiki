@@ -32,4 +32,27 @@ I consider these folks to be my teachers/mentors on Neovim setup and configurati
 
 `Sudo apt install neovim`
 
+### Configure Neovim
+
+* **Create the following directory structure**
+The file init.vim is where all other config file will be sourced.
+Plugins.vim will be where each plugin is listed by plug.vim.
+~/.config/nvim/autoload/plugged/ is the directory where each plugin will be 
+downloaded and installed by the plug.vim program.
+
+
+`mkdir -P ~/.config/nvim`
+
+`cd ~/.config/nvim`
+
+`touch init.vim`
+
+
+`mkdir -P ~/.config/nvim/vim-plugged`
+
+`cd ~/.configi/nvim/vim-plug`
+
+`touch plugins.vim`
+
+
 
