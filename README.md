@@ -14,8 +14,10 @@
 ## Sections
 
 ### Neovim Install for Ubuntu 20.04
-    *Open Terminal
-    *Add The Repository
+
+    * **Open Terminal**
+    * **Add The Repository**
+
     ''''
     $ sudo add-apt-repository ppa:neovim-ppa/unstable
     ''''
