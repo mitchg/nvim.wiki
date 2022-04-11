@@ -15,8 +15,11 @@ I consider these folks to be my teachers/mentors on Neovim setup and configurati
 ### Neovim Install for Ubuntu 20.0
 * **Open Terminal**
 * **Add The Repository**
+
 `$ sudo add-apt-repository ppa:neovim-ppa/unstable`
 
 * **Update and Install**
+
 `$ sudo apt-get update`
+
 `$ sudo apt-get install neovim`
